@@ -29,7 +29,7 @@ See also: [Problem Analysis](Problem-Analysis)
 
 
 
-# 3.2 5×Why Analysis – LocalTable Problem - Lara**
+# 3.2 **5×Why Analysis – LocalTable Problem - Lara**
 
 **1. Why is the problem a problem?**
 
