@@ -25,5 +25,3 @@ See also:
 ---
 
 
-Back to [Home](Home)
-
