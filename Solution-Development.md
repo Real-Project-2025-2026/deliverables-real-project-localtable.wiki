@@ -26,7 +26,7 @@ Sponti transforms these "dead hours" into revenue hours.
 Distinction from existing tools and unique selling points of Sponti.
 
 
-See also: [Solution Development](Solution-Development)
+See also: [Solution Concept – Sponti](Solution-Concept)
 
 
 ---
