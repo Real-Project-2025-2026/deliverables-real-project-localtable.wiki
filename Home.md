@@ -97,6 +97,7 @@ Number of interviews conducted.</li>
 <li><strong>Data preparation</strong>
 Transcription and categorization of responses.
 Identification of recurring patterns and statements.</li>
+
 <li><strong>Key insights</strong>
 Confirmation of off-peak problem: frequency and severity.
 Previous solution approaches by operators and their effectiveness.
@@ -133,5 +134,18 @@ OpenTable | Large, well-established reservation platform with tools for managing
 <p><strong>→Resulting Opportunity:</strong> LocalTable addresses these gaps by offering <strong>time-specific incentives</strong>, <strong>demand steering</strong>, and <strong>capacity-aware features</strong></p>
 <p>&lt;/aside&gt;</p>
 <!-- notionvc: 7c71ee89-b986-45d2-8809-12a95d8fa785 --><!--EndFragment-->
+</body>
+</html>
+<html>
+<body>
+<!--StartFragment-->
+Competitor | What they do | Strengths | Weaknesses
+-- | -- | -- | --
+OpenTable | Large, well-established reservation platform with tools for managing tables, bookings, and guest data. | - Strong brand recognition- Solid management features- Visibility through ratings and reviews- Widely integrated in the industry | - No features to influence guest flow across the day- Does not encourage off-peak visits- Can be costly for restaurants- Focuses mainly on reservations, not on improving restaurant utilization
+Quandoo | European reservation service with a strong presence in the DACH region. | - Good regional coverage- Simple, user-friendly interface- Reasonable pricing- Reliable reservation management | - Smaller international reach- No mechanisms to shift demand between peak and off-peak times- Primarily a reactive booking tool- Limited impact on operational efficiency
+Resmio | German booking and guest management tool designed for small and mid-sized restaurants. | - Strong local focus- Affordable and practical- Useful features for day-to-day operations (walk-ins, waitlists)- Easy to implement | - No strong consumer platform behind it- Does not affect demand patterns- Concentrates on organization rather than optimization- Lacks incentives for filling weaker time slots
+NeoTaste | Membership-based app offering restaurant deals to attract new visitors. | - High appeal through discounts- Easy way for restaurants to gain visibility- Low entry barrier for guests- Often drives first-time visits | - Discounts are not tied to specific time slots- Can add pressure during peak hours- Creates margin pressure- Loyalty tends to be
+
+<!--EndFragment-->
 </body>
 </html>
