@@ -8,7 +8,6 @@ Navigate the wiki using the sections below:
 1. [Executive Summary](Executive-Summary)
 2. [Introduction](Introduction)
 3. [Problem Analysis](Problem-Analysis)
-## test
 4. [Methodology & Data Collection](Methodology)
 5. [Market Analysis](Market-Analysis)
 6. [Solution Development](Solution-Development)
