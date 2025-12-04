@@ -10,14 +10,20 @@ Navigate the wiki using the sections below:
 3. [Problem Analysis](Problem-Analysis)
 4. [Methodology & Data Collection](Methodology)
 5. [Market Analysis](Market-Analysis)
-6. [Solution Development](Solution-Development)
-7. [Solution Concept – Sponti](Solution-Concept)
-8. [Solution Validation](Solution-Validation)
-9. [Business Plan](Business-Plan)
-10. [Implementation & Roadmap](Implementation-Roadmap)
-11. [Critical Reflection](Critical-Reflection)
-12. [Conclusion & Outlook](Conclusion-Outlook)
-13. [Appendix](Appendix)
+6. [Solution Concept – Sponti](Solution-Concept)
+7. [Solution Validation](Solution-Validation)
+8. [Business Plan](Business-Plan)
+9. [Implementation & Roadmap](Implementation-Roadmap)
+10. [Critical Reflection](Critical-Reflection)
+11. [Conclusion & Outlook](Conclusion-Outlook)
+12. [Appendix](Appendix)
 
 ---
+See also: 
+
+
+---
+
+
+Back to [Home](Home)
 
