@@ -25,9 +25,6 @@ A digital platform helps restaurants optimize occupancy via:
 
 > *"Every Friday night we’re fully booked, but on Tuesdays we barely cover costs. I need a way to balance that.”* — Interviewed owner
 
-See also: [Problem Analysis](Problem-Analysis)
-
-
 
 # 3.2 **5×Why Analysis – LocalTable Problem - Lara**
 
@@ -57,8 +54,10 @@ Because the overall dining ecosystem is not built for temporal balancing:
 
 As a result, off-peak potential remains unused while peak periods are overloaded.
 
+See also: [Problem Analysis](Problem-Analysis)
 
 
 ---
+
 
 Back to [Home](Home)
