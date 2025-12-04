@@ -54,7 +54,7 @@ Because the overall dining ecosystem is not built for temporal balancing:
 
 As a result, off-peak potential remains unused while peak periods are overloaded.
 
-See also: [Problem Analysis](Problem-Analysis)
+See also: [Methodology & Data Collection](Methodology)
 
 
 ---
