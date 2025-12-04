@@ -30,3 +30,11 @@ Adjustments to the concept based on interview results.
 - **Documentation**
 Summary of core findings.
 Detailed analysis in appendix (including anonymized quotes).
+
+See also: [Market Analysis](Market-Analysis)
+
+
+---
+
+
+Back to [Home](Home)
