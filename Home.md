@@ -21,11 +21,3 @@ Navigate the wiki using the sections below:
 
 ---
 
-## 1. Executive Summary
-
-- **Problem Statement:** Urban restaurants suffer from demand peaks and lows, causing lost revenue and inefficiency.
-- **Solution Approach:** "Sponti" – a digital platform to intelligently balance restaurant occupancy through dynamic pricing and gamified engagement.
-- **Key Findings:** Off-peak gaps confirmed by research and interviews; existing tools insufficient; both restaurant owners and diners would adopt time-based incentives.
-- **Business Plan:** See detailed appendix for full plan, market sizing, and projections.
-
-Continue with [2. Introduction](Introduction).
