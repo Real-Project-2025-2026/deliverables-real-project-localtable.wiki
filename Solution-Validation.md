@@ -26,3 +26,10 @@
 - **Proof of concept:** Confirmation that dynamic pricing drives off-peak demand and quantification of additional revenue.
 - **Critical learnings:** Optimal discount levels, consumer response patterns, and technical requirements.
 - **Iteration:** Adjustments made based on validation feedback and feature prioritization for MVP.
+
+See also: [Business Plan](Business-Plan)
+
+---
+
+
+Back to [Home](Home)
