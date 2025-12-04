@@ -16,6 +16,8 @@ A digital platform helps restaurants optimize occupancy via:
 - Secondary market and user research by team
 - Analysis to validate and prioritize solution features
 
+#### test
+
 See also:
 - [3.1 Structural Off-Peak Gap](Structural-Off-Peak-Gap)
 - [5×Why Analysis](5xWhy-Analysis)
