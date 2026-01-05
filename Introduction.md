@@ -1,9 +1,15 @@
-# 2. Introduction
+# 2. Introduction (Emin)
 
-Urban dining is characterized by marked demand fluctuations that strain the business viability of independent restaurants. This project explores the relevance, impact, and solution design for balancing occupancy across time.
+In the vibrant culinary landscape of Munich, a paradoxical problem persists: while popular restaurants are often overbooked weeks in advance during peak hours, many independent establishments sit nearly empty during the afternoon and early evening. This "peak-and-valley" demand cycle creates a significant financial burden for restaurant owners who face high fixed costs for rent and staff that must be paid regardless of occupancy.
 
-- **Motivation:** Steady occupancy is crucial to restaurant survival, especially with high fixed costs.
-- **Objectives:** Identify core pain points, validate solution feasibility, and deliver a business model for Sponti.
-- **Structure:** The report follows a structured analysis, from problem identification through research and validation, to product and business planning.
+At the same time, Munich’s large student population (approximately 150,000 individuals) faces increasing financial pressure due to the high cost of living. While students have the most flexible schedules, they lack a centralized tool to find affordable, spontaneous dining options that fit their budget.
+
+The goal of this project is to develop **Sponti**, a digital ecosystem that bridges the gap between underutilized restaurant capacity and price-sensitive consumers.
+
+By implementing a dynamic, time-based incentive system, we aim to:
+
+- **Optimize Restaurant Revenue:** Transform "dead hours" into profitable windows.
+- **Increase Accessibility:** Provide students with high-quality dining options at a lower price point.
+- **Balance Urban Demand:** Reduce the strain on restaurants during peak hours by shifting flexible diners to off-peak times.
 
 Next: [Problem Analysis](Problem-Analysis)
