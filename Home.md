@@ -1,6 +1,6 @@
-#  Strukturierte Gliederung
-
 #  Final Report
+
+#  Strukturierte Gliederung
 
 Welcome to the documentation for the "Sponti" project – a digital solution to optimize restaurant occupancy and profitability through dynamic pricing and smart engagement.
 
