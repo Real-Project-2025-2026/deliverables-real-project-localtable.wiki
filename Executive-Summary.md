@@ -1,22 +1,14 @@
-# 1. Executive Summary
+# 1. Executive Summary - (Chiara & Lara) ✅
 
-This report proposes "Sponti" as an innovative digital platform to address a structural inefficiency in urban gastronomy: uneven restaurant demand.
+Problem statement: Many independent restaurants in Munich operate all day but struggle with low occupancy and lost revenue during off-peak hours. At the same time, students are highly price-sensitive and flexible in their dining times, yet lack real-time information and incentives to eat outside peak hours. This mismatch leads to empty tables for restaurants and missed affordable dining opportunities for students
 
-- **Problem:** Many restaurants are overcrowded during peak hours and empty at other times, leading to financial and operational strain.
-- **Solution:** Sponti applies demand prediction, dynamic time-based pricing, and gamified engagement via a digital interface connecting restaurants, diners, and city data.
-- **Key Findings & Recommendations:** Pilot interviews confirm that owners struggle to fill off-peak periods, and young urban diners are highly responsive to time-based incentives. Existing tools do not target this core challenge.
-- **Business Plan:** The solution targets Munich for launch, focusing on student-rich districts. Projected break-even late Year 2 with scalable expansion potential. For details, see [Business Plan](Business-Plan).
+Solution summary: An app based Solution to better occupancy rates in restaurants during off peak hours. Using dynamic pricing and customer benefits in order to bring clients in when the restaurant would usually stay empty. This will result in more revenue for restaurant owners and better time management and utilization of staff. On the user side, it brings consumer benefits in the form of reduced prices and good dining offers.
 
+Key findings: Based on our interviews with restaurant owners and students, off-peak hours represent a recurring operational and revenue challenge for restaurants that are open all-day, while students are a flexible but insufficiently targeted customer segment that responds positively to real-time, price-based dining incentives
 
-or 
+Recommendations: Develop a simple digital platform that enables restaurants to offer time-based discounts during non-peak hours, directly addressing the needs identified in the interviews to increase table utilization and incremental revenue
 
-
-## 1. Executive Summary
-
-- **Problem Statement:** Urban restaurants suffer from demand peaks and lows, causing lost revenue and inefficiency.
-- **Solution Approach:** "Sponti" – a digital platform to intelligently balance restaurant occupancy through dynamic pricing and gamified engagement.
-- **Key Findings:** Off-peak gaps confirmed by research and interviews; existing tools insufficient; both restaurant owners and diners would adopt time-based incentives.
-- **Business Plan:** See detailed appendix for full plan, market sizing, and projections.
+→ A detailed Business Plan can be found in section 8
 
 Continue with [2. Introduction](Introduction).
 
