@@ -7,7 +7,7 @@ Welcome to the documentation for the "Sponti" project – a digital solution to 
 Navigate the wiki using the sections below:
 
 ## Contents
-1. [1. Executive Summary ‐ (Chiara & Lara) ✅](1. Executive Summary ‐ (Chiara & Lara) ✅)
+1. [1. Executive Summary](https://github.com/Real-Project-2025-2026/deliverables-real-project-localtable/wiki/1.-Executive-Summary-%E2%80%90-%28Chiara-%26-Lara%29-%E2%9C%85/_edit)
 2. [Introduction](Introduction)
 3. [Problem Analysis](Problem-Analysis)
 4. [Methodology & Data Collection](Methodology)
