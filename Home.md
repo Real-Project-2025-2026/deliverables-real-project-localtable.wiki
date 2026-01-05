@@ -21,8 +21,6 @@ Navigate the wiki using the sections below:
 12. [Appendix](Appendix)
 
 ---
-See also: 
-[1. Executive Summary](https://github.com/Real-Project-2025-2026/deliverables-real-project-localtable/wiki/1.-Executive-Summary-%E2%80%90-(Chiara-&-Lara)-%E2%9C%85)
 
 ---
 
