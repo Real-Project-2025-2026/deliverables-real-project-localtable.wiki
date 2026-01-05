@@ -1,6 +1,6 @@
 
 
-See also: [Solution Development](Solution-Development)
+See also: [Solution Concept – Sponti](Solution-Concept)
 
 
 ---
