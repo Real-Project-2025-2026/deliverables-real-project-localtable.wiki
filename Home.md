@@ -7,7 +7,7 @@ Welcome to the documentation for the "Sponti" project – a digital solution to 
 Navigate the wiki using the sections below:
 
 ## Contents
-1. [Executive Summary](Executive-Summary)
+1. [1. Executive Summary ‐ (Chiara & Lara) ✅](1. Executive Summary ‐ (Chiara & Lara) ✅)
 2. [Introduction](Introduction)
 3. [Problem Analysis](Problem-Analysis)
 4. [Methodology & Data Collection](Methodology)
