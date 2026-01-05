@@ -7,8 +7,8 @@ Welcome to the documentation for the "Sponti" project – a digital solution to 
 Navigate the wiki using the sections below:
 
 ## Contents
-1. [1. Executive Summary](https://github.com/Real-Project-2025-2026/deliverables-real-project-localtable/wiki/1.-Executive-Summary-%E2%80%90-(Chiara-&-Lara)-%E2%9C%85)
-2. [2. Introduction (Emin)](https://github.com/Real-Project-2025-2026/deliverables-real-project-localtable/wiki/2.-Introduction-(Emin))
+[1. Executive Summary](https://github.com/Real-Project-2025-2026/deliverables-real-project-localtable/wiki/1.-Executive-Summary-%E2%80%90-(Chiara-&-Lara)-%E2%9C%85)
+[2. Introduction (Emin)](https://github.com/Real-Project-2025-2026/deliverables-real-project-localtable/wiki/2.-Introduction-(Emin))
 3. [Problem Analysis](Problem-Analysis)
 4. [Methodology & Data Collection](Methodology)
 5. [Market Analysis](Market-Analysis)
