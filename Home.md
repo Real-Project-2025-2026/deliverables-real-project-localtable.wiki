@@ -8,8 +8,8 @@ Navigate the wiki using the sections below:
 ## Contents
 
 1. [Executive Summary](1.-Executive-Summary-%E2%80%90-(Chiara-&-Lara)-%E2%9C%85)
-2. [Introduction](Introduction)
-3. [Problem Analysis](Problem-Analysis)
+2. [Introduction](2.-Introduction-(Emin))
+3. [Problem Analysis](3.-Problem-Analysis)
 4. [Methodology & Data Collection](Methodology)
 5. [Market Analysis](Market-Analysis)
 6. [Solution Concept – Sponti](Solution-Concept)
