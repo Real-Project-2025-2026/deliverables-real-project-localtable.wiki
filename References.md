@@ -17,6 +17,57 @@
     
     DEHOGA Bayern (2025): Gastgewerbe in Bayern kämpft weiter mit Umsatzeinbußen und Kostensteigerungen, via: https://www.dehoga-bayern.de/aktuelles/presse/pressemitteilungen/pressedetail/news/gastgewerbe-in-bayern-kaempft-weiter-mit-umsatzeinbussen-und-kostensteigerungen/, last opened 15.12.2025
     
+- Sources to 5.1 Competitor Analysis
+
+    OpenTable (2025): Restaurant solutions for partners,
+via: https://www.opentable.com/restaurant-solutions/,
+last opened 28.12.2025.
+
+
+    Resmio (2025): Online table reservation and guest management for restaurants,
+via: https://www.resmio.com/,
+last opened 28.12.2025.
+
+
+    Quandoo (2025): Restaurant solutions and reservation management,
+via: https://www.quandoo.de/,
+last opened 28.12.2025.
+
+
+    Crunchbase (2025): Company profile: Quandoo,
+via: https://www.crunchbase.com/organization/quandoo,
+last opened 28.12.2025.
+
+
+    NeoTaste (2025): NeoTaste for restaurants,
+via: https://neotaste.com/de/restaurants,
+last opened 28.12.2025.
+
+
+    Gastrotel (2025): Digitaler Vormarsch für die Geschmacksnerven,
+via: [https://www.gastrotel.de/news/newsdetail/news/show/News/digitaler-vormarsch-fuer-die-geschmacksnerven/](https://www.gastrotel.de/news/newsdetail/news/show/News/digitaler-vormarsch-fuer-die-geschmacksnerven/?utm_source=chatgpt.com),
+last opened 28.12.2025.
+
+
+    Too Good To Go (2025): About us – business model and mission,
+via: https://www.toogoodtogo.com/about-us,
+last opened 28.12.2025.
+
+
+    Tripadvisor (2025): Business success stories,
+via: https://www.tripadvisor.com/business/success-stories,
+last opened 28.12.2025.
+
+
+    Uber Eats (2025): Uber Eats for restaurant partners,
+via: https://merchants.ubereats.com/de/de/business/restaurants/,
+last opened 28.12.2025.
+
+
+    Eat App (2025): Comparison of restaurant reservation and management systems,
+via: [https://restaurant.eatapp.co/compare](https://restaurant.eatapp.co/compare?utm_source=chatgpt.com),
+last opened 28.12.2025.
+
 - Sources to 5.4 Market Size Estimation 
     
     Greafe, L. (2025): Gastronomie in Deutschland - Daten & Fakten, Statista, Via:  https://de.statista.com/themen/137/gastronomie/, last opened 15.12.2025
