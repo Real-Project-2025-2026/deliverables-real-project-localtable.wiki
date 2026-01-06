@@ -1,14 +1,13 @@
 ## 12. Appendix
 
-- Detailed Business Plan
-- Market data and statistics
-- Survey results or interviews - Emin
+- References
+- Survey results or interviews 
 - Prototype screenshots or mockups
 
 
 ### 12.1 References
 
-#### Sources to 3.3.1 Secondary Research (Chiara)
+#### Sources to 3.3.1 Secondary Research 
 Bundesverband der Systemgastronomie E.V. (2024): Branchendaten der Systemgastronomie 2024,via: https://www.bundesverband-systemgastronomie.de/die-systemgastronomie/branchendaten.html, last opened 15.12.2025
 
 fizz (2025): Lightspeed-Studie: Gäste gehen seltener aus[…], via: [https://www.meininger.de/gastronomie/management/lightspeed-studie-gaeste-gehen-seltener-aus-und-verzichten-auf-vorspeisen](https://www.meininger.de/gastronomie/management/lightspeed-studie-gaeste-gehen-seltener-aus-und-verzichten-auf-vorspeisen?utm_source=chatgpt.com), last opened 15.12.2025
@@ -23,7 +22,7 @@ Statista (2025): Statistik-Report zum Thema Gastronomie, via: https://de.statist
 
 DEHOGA Bayern (2025): Gastgewerbe in Bayern kämpft weiter mit Umsatzeinbußen und Kostensteigerungen, via: https://www.dehoga-bayern.de/aktuelles/presse/pressemitteilungen/pressedetail/news/gastgewerbe-in-bayern-kaempft-weiter-mit-umsatzeinbussen-und-kostensteigerungen/, last opened 15.12.2025
 
-#### Sources to 5.4 Market Size Estimation (Chiara)
+#### Sources to 5.4 Market Size Estimation 
 Greafe, L. (2025): Gastronomie in Deutschland - Daten & Fakten, Statista, Via: https://de.statista.com/themen/137/gastronomie/, last opened 15.12.2025
 
 Smartscrapers (2025): List of Restaurants in Munich, via: https://rentechdigital.com/smartscraper/business-report-details/germany/bavaria/list-of-restaurants-in-munich, last opened 15.12.2025
@@ -33,7 +32,7 @@ CHE Hochschuldaten (2025): How many students are there in Germany?, via: https:/
 Google Maps, Munich, Glockenbachviertel, Restaurants, via: https://www.google.com/maps/search/Restaurants/@48.125758,11.5604487,15.7z?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D, last opened 16.12.2025
 
 
-#### Sources to 9.4 Financial Planning - (Chiara)
+#### Sources to 9.4 Financial Planning 
 EBITDA → Chidimma, M.-G. (2020). *International Journal of Computer Applications Technology and Research*, 9(12), 336–349. ISSN 2319–8656.
 
 Other financial indicators → Seebacher, W. (2019). *Management Accounting: Bilanz, Gewinn- und Verlustrechnung, Erfolgsplan, Finanzplan, Planbilanz* (7. Auflage.). Gaius Maecenas Verlag.    
