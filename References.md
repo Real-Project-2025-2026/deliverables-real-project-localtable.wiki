@@ -50,3 +50,8 @@
     Working student salaries (average of **16,50€/hour**) → https://www.campusjaeger.de/werkstudent/muenchen/marketing
     
     (average of 17€/hour) → https://www.glassdoor.de/Salaries/munich-werkstudent-softwareentwicklung-salary-SRCH_IL.0,6_IM1053_KO7,38.htm?countryRedirect=true
+
+---
+
+
+Back to [Home](Home)
