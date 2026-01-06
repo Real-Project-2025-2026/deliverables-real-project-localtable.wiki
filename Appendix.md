@@ -3,6 +3,9 @@
 - References
 - Survey results or interviews 
 - Prototype screenshots or mockups
+![alt](url)
+<img width="1024" height="1536" alt="QR-code" src="https://github.com/user-attachments/assets/cc32ab5b-8d78-4213-abc2-dbc70074003b" />
+
 
 
 ### 12.1 References
