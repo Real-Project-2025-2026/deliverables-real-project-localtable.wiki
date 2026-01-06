@@ -6,7 +6,7 @@
 - Prototype screenshots or mockups
 
 
-### 12.2 References
+### 12.1 References
 
 #### Sources to 3.3.1 Secondary Research (Chiara)
 Bundesverband der Systemgastronomie E.V. (2024): Branchendaten der Systemgastronomie 2024,via: https://www.bundesverband-systemgastronomie.de/die-systemgastronomie/branchendaten.html, last opened 15.12.2025
