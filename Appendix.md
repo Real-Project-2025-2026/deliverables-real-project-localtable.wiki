@@ -56,3 +56,10 @@ Working student salaries (average of **16,50€/hour**) → https://www.campusja
 
 Working Student Softwareengeneering (average of 17€/hour) → https://www.glassdoor.de/Salaries/munich-werkstudent-softwareentwicklung-salary-SRCH_IL.0,6_IM1053_KO7,38.htm?countryRedirect=true
 
+
+See also: 14. [References](References)
+
+---
+
+
+Back to [Home](Home)
