@@ -392,3 +392,117 @@ The platform is built as a digital product, enabling technical scaling with low 
 Sponti connects students in Munich with real-time deals at independent local restaurants - filling empty tables and making dining spontaneous, social, and affordable.
 
 </aside>
+
+<html>
+<body>
+<!--StartFragment--><h2>9.3 Financial Planning - (Chiara)</h2>
+<p><strong>Revenue Model</strong> (as seen in 9.1 Business Model)</p>
+<ul>
+<li>Commission-Based Revenue Model, which is charged per completed customer visit</li>
+<li>Commission rate of <strong>7%</strong>, based on two interviews with Restaurant Owners</li>
+</ul>
+<h3>9.3.1 P&amp;L Calculation</h3>
+<p>General Information:</p>
+<ul>
+<li><strong>150.000 Students</strong> in Munich</li>
+<li>~1.200 Restaurants in Munich</li>
+<li>out of that 70% are independent Restaurants → 940  Restaurants</li>
+<li>about 30% of that are open all day long → <strong>282 Restaurants</strong> - This is based on a calculation we did by analyzing one quarter via google maps and finding out what percentage of restaurants within that quarter are open all day; we applied our findings to the whole city since there are no direct sources stating how many restaurants are open throughout the whole day (→ see also 5.4.2 Market Size estimation)</li>
+<li>we expect users to visit a restaurant through our app about <strong>once to twice</strong> a month based on Interview findings</li>
+<li>The Price is equivalent to the <strong>commission per booking we receive</strong>; we calculated an average of 20€ per Restaurant visit, about 20% price reduction (Deal on the App) and a 7% commission resulting in a <strong>price of €1,12</strong> (→ of course this can vary, but in order to provide financial estimation I used this as our base “price”)</li>
+<li>Nr. of guests referred is always the student amount times 1,5 (since they´ll visit once or twice a month)</li>
+</ul>
+<ol>
+<li>
+<p><strong>Realistic user adaption rates:</strong></p>
+<p><strong>First Year</strong></p>
+<p><strong>Months 1-3 (0.25-0.55%)</strong></p>
+<p><strong>Platform reach: 375 - 825 students</strong></p>
+<ul>
+<li>20-30 restaurants live</li>
+<li>Launch in 1-2 student districts (e.g. Maxvorstadt, Univiertel)</li>
+</ul>
+<p><strong>Months 4-6 (0.7-1.2%)</strong></p>
+<p><strong>Platform reach:</strong> <strong>1,050 - 1,800 students</strong></p>
+<ul>
+<li>40-60 restaurants live</li>
+<li>Expansion to 3-4 districts</li>
+</ul>
+<p><strong>Months 7-9 (1.47-1.97%)</strong></p>
+<p><strong>Platform reach: 2,200 - 2,950 students</strong></p>
+<ul>
+<li>70-90 restaurants live</li>
+<li>higher Marketing efforts during the summer season → more free time for students</li>
+</ul>
+<p><strong>Months 10-12 (2-2.13%)</strong></p>
+<p><strong>Platform reach: 3,000 - 3,200 students</strong></p>
+<ul>
+<li>~100 restaurants live</li>
+<li>expect slower app registration since university starts again → during winter we usually have less time to go out</li>
+</ul>
+<p><strong>Second Year</strong></p>
+<p>→ we expect our app to grow slowly but steadily in a year round adoption rate 2.27-3.33%, reaching 3.400 users in January and ending up with 5.000 users in December</p>
+</li>
+<li>
+<p><strong>Marketing</strong></p>
+<ul>
+<li>Months 1-3: €1,000-1,300/month for a strong market penetration</li>
+<li>Months 4-7: <strong>€800-€900/month</strong> for student outreach and digital ads</li>
+<li>Months 10-12: <strong>€800/month</strong> keeping up local partnerships and ads</li>
+</ul>
+</li>
+<li>
+<p><strong>Product &amp; Tech</strong></p>
+<ul>
+<li><strong>~€100/month</strong> for servers and outsourced maintenance during the first year</li>
+<li>In later years, tech is integrated into the fixed cost base → core product heavily reliant on IT</li>
+</ul>
+</li>
+<li>
+<p><strong>Sales</strong></p>
+<ul>
+<li>Months 1-3: <strong>€200-€400/month</strong> more in person sale efforts for the starting seasons</li>
+<li>After - steadily <strong>€100/month</strong> since we don´t sell a physical product and the app is free to use (put focus on marketing and HR)</li>
+</ul>
+</li>
+<li>
+<p><strong>HR / Team Structure</strong></p>
+<p>Sponti begins with a small, 2 person team:</p>
+<ul>
+<li><strong>Months 1–6:</strong>
+<ul>
+<li>1 founder (full-time) (Marketing Admin ⇒ €2,500 per month)</li>
+<li>1 part-time student assistant (16,50€ per hour; 20 hours per week ⇒ €1,320 per month)</li>
+<li>Personnel cost equivalent: <strong>~€3,820/month</strong></li>
+</ul>
+</li>
+<li><strong>Month 7 onward:</strong>
+<ul>
+<li>Adding 1 IT Working student for further Software development  (16€ - 18€ hourly wage; 20 hours per week)</li>
+<li>Personnel cost increases by €1,360 ⇒ <strong>€5,180/month</strong></li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>General Costs</strong></p>
+<ul>
+<li><strong>€200/month</strong> for tools, insurance, and legal services</li>
+<li>relatively low since the product is “only” an app</li>
+</ul>
+</li>
+</ol>
+<h3><strong>9.3.2 Financial Forecast (Years 1-3)</strong></h3>
+<p><strong>Revenue Forecast</strong></p>
+
+Year | Restaurants On-boarded | Students as App Users | Total Revenue
+-- | -- | -- | --
+Year 1 | 100 | 3.200 | €38.640
+Year 2 | 200 | 5.600 | €87.780
+Year 3 | 280 (≈SAM Restaurants) | ~8.000 | ~€144.000
+
+
+<p><strong>Break-even</strong> Achieved by March of <strong>Year 2</strong>, driven by growing student usage and strong restaurant on-boarding.</p>
+<!-- notionvc: ea3cfa0d-d21c-4e1b-b0d1-e94aa714279b --><!--EndFragment-->
+</body>
+</html>
