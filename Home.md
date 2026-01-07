@@ -14,7 +14,7 @@ Navigate the wiki using the sections below:
 5. [Market Analysis](5.-Market-Analysis-‐-(Lara-&-Chiara))
 6. [Solution Development](6.-Solution-Development)
 7. [Solution Concept – "Sponti"](7.-Solution-Concept-‐-"Sponti"-‐-(Hossam))
-8. [Solution Validation](8.-Solution-Validation-‐-Emin)
+8. [Solution Validation and Prototype](8.-Solution-Validation-and-Prototype-‐-Emin-&-Hossam)
 9. [Business Plan](9.-Business-Plan-‐-(Lara-&-Chiara))
 10. [Implementation](10.-Implementation-‐-(Hossam))
 11. [Critical Reflection](11.-Critical-Reflection-‐-(Lara))
