@@ -3,7 +3,9 @@
 - Sources to 3.3.1 Secondary Research 
     
     Bundesverband der Systemgastronomie E.V. (2024): Branchendaten der Systemgastronomie 2024,via: https://www.bundesverband-systemgastronomie.de/die-systemgastronomie/branchendaten.html, last opened 15.12.2025
-    
+
+    Consult Gastro. (n.d.). Restaurant Kosten. [https://consult-gastro.de/restaurant-kosten/](https://consult-gastro.de/restaurant-kosten/)
+
     fizz (2025): Lightspeed-Studie: Gäste gehen seltener aus[…], via: [https://www.meininger.de/gastronomie/management/lightspeed-studie-gaeste-gehen-seltener-aus-und-verzichten-auf-vorspeisen](https://www.meininger.de/gastronomie/management/lightspeed-studie-gaeste-gehen-seltener-aus-und-verzichten-auf-vorspeisen?utm_source=chatgpt.com), last opened 15.12.2025
     
     Bayerisches Zentrum für Tourismus (2024): Wie Deutschland essen geht […], via: [https://bzt.bayern/umfrage_konsumverhalten_gastgewerbe](https://bzt.bayern/umfrage_konsumverhalten_gastgewerbe/?utm_source=chatgpt.com), last opened 15.12.2025
@@ -77,7 +79,16 @@ last opened 28.12.2025.
     CHE Hochschuldaten (2025): How many students are there in Germany?, via: https://hochschuldaten.che.de/data-on-higher-education-in-germany/students/, last opened 15.12.2025
     
     Google Maps, Munich, Glockenbachviertel, Restaurants, via: https://www.google.com/maps/search/Restaurants/@48.125758,11.5604487,15.7z?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D, last opened 16.12.2025
-    
+   
+- Sources to 8.4  Empirical Proof of Demand
+    Susskind, A. M., Reynolds, D., & Tsuchiya, E. (2004). An evaluation of guests' preferred incentives to shift time-variable demand in restaurants. *Cornell Hotel and Restaurant Administration Quarterly, 45*(1), 68–84. https://doi.org/10.1177/0010880403260108
+
+    Boston Consulting Group. (2024). *EMESA consumer sentiment Germany 2025*. [https://media-publications.bcg.com/EMESA-ConsumerSentiment-Germany-2025.pdf?mkt_tok=Nzk5LUlPQi04ODMAAAGbIioIfrDYObj8Sl6-RU2UEIzvTJTRde1fMmxgYwckx9K-Fj5yG_Y4-snqBqAyZcsTNjckJHlBoIlvla725bOxDIDJZMjsZkz3kp4CMM_IJB4Agq8](https://www.google.com/search?q=https://media-publications.bcg.com/EMESA-ConsumerSentiment-Germany-2025.pdf%3Fmkt_tok%3DNzk5LUlPQi04ODMAAAGbIioIfrDYObj8Sl6-RU2UEIzvTJTRde1fMmxgYwckx9K-Fj5yG_Y4-snqBqAyZcsTNjckJHlBoIlvla725bOxDIDJZMjsZkz3kp4CMM_IJB4Agq8)
+
+    Mintel Group. (2023). *Germany eating out review market report 2023*. https://store.mintel.com/report/germany-eating-out-review-market-report-2023
+
+    TheFork. (2023). *Press kit 2023 new brand* [Press release]. https://cdn-blog.thefork.com/static/2023-06/press%20kit%202023%20new%20brand%20%282%29.pdf?VersionId=UKpjEaaV3vUwEax1k7f2LRG25o14M3.r
+
 - Sources to 9.4 Financial Planning 
     
     EBITDA → Chidimma, M.-G. (2020). *International Journal of Computer Applications Technology and Research*, 9(12), 336–349. ISSN 2319–8656.
